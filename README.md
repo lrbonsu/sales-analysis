@@ -153,5 +153,3 @@ Tableau Dashboard: [Retail Sales Performance Dashboard](https://public.tableau.c
 
 ## Author
 Lynnetta Bonsu — [LinkedIn](https://www.linkedin.com/in/lrbonsu/) | [Tableau Public](https://public.tableau.com/app/profile/lynnetta.bonsu/vizzes) | [GitHub](https://github.com/lrbonsu)
-# sales-analysis
-# sales-analysis
